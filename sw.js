@@ -1,5 +1,5 @@
 // 翻頁時鐘：離線快取。改了檔案時把版本號加一，裝置就會更新。
-const CACHE = 'flipclock-v1';
+const CACHE = 'flipclock-v2';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
