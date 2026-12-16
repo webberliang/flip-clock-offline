@@ -26,7 +26,8 @@ body.idle{cursor:none}
 <body>
 <style>
 main{--s:min(43.16vw,61.84vh);height:100vh;height:100dvh;display:flex;align-items:center;justify-content:center;gap:calc(var(--s)*.0796)}
-@media (orientation:portrait){main{flex-direction:column;--s:min(86vw,44dvh)}}
+@media (orientation:portrait){main{flex-direction:column;--s:min(86.1vw,43.16vh);--s:min(86.1vw,43.16dvh)}}
+@media (orientation:landscape) and (max-height:540px){main{--s:min(86.1vh,43.16vw);--s:min(86.1dvh,43.16vw)}}
 .card{position:relative;width:var(--s);height:var(--s);perspective:calc(var(--s)*4);font:700 calc(var(--s)*.75/var(--capr,.714))/1 var(--ff)}
 .card::after{content:"";position:absolute;left:0;right:0;top:50%;height:max(3px,calc(var(--s)*.0141));transform:translateY(-50%);background:var(--bg);z-index:5}
 .h{position:absolute;inset:0;background:var(--card);border-radius:calc(var(--s)*.095);display:grid;place-items:center;place-content:center;backface-visibility:hidden;-webkit-backface-visibility:hidden}
